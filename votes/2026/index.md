@@ -5,10 +5,11 @@ title: "RCADA Votes — 2026"
 
 ## RCADA Votes — 2026
 
-**74 committed votes** · Yes: 44 · No: 3 · Abstain: 27
+**75 committed votes** · Yes: 44 · No: 3 · Abstain: 28
 
 | Date | Proposal | Vote | Type |
 |---|---|---|---|
+| 2026-12-18 | [Cardano Global Events 2027: Treasury Withdrawal of 24,995,775 ADA](Cardano Global Events 2027_Treasury Withdrawal of 24,995,775 ada.html) | Abstain | Treasury Withdrawals |
 | 2026-11-25 | [State of the Cardano Developer Ecosystem - 2026 Survey](State of the Cardano Developer Ecosystem - 2026 Survey.html) | Abstain | Info Action |
 | 2026-11-12 | [Cardano Strategic Copper Reserve \| ₳22M RWA Tokenization](Cardano Strategic Copper Reserve ₳22M RWA Tokenization.html) | no | Treasury Withdrawals |
 | 2026-10-10 | [Reduce minPoolCost to 75 ada](Reduce minPoolCost to 75 ada.html) | Yes | Protocol Parameter Change |
