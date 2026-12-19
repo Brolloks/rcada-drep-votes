@@ -5,10 +5,11 @@ title: "RCADA Votes — 2026"
 
 ## RCADA Votes — 2026
 
-**75 committed votes** · Yes: 44 · No: 3 · Abstain: 28
+**76 committed votes** · Yes: 44 · No: 4 · Abstain: 28
 
 | Date | Proposal | Vote | Type |
 |---|---|---|---|
+| 2026-12-19 | [Mesh SDK Maintenance 2026: the first year of yearly funding](Mesh SDK Maintenance 2026_the first year of yearly funding.html) | No | Treasury Withdrawals |
 | 2026-12-18 | [Cardano Global Events 2027: Treasury Withdrawal of 24,995,775 ADA](Cardano Global Events 2027_Treasury Withdrawal of 24,995,775 ada.html) | Abstain | Treasury Withdrawals |
 | 2026-11-25 | [State of the Cardano Developer Ecosystem - 2026 Survey](State of the Cardano Developer Ecosystem - 2026 Survey.html) | Abstain | Info Action |
 | 2026-11-12 | [Cardano Strategic Copper Reserve \| ₳22M RWA Tokenization](Cardano Strategic Copper Reserve ₳22M RWA Tokenization.html) | no | Treasury Withdrawals |
